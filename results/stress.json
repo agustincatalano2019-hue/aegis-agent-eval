@@ -1,0 +1,91 @@
+{
+  "runs": [
+    {
+      "seed": 7,
+      "cases": 1200,
+      "success": 0.8883333333333333,
+      "failures": [
+        {
+          "category": "lexical_gap",
+          "reason": "no eligible evidence",
+          "count": 34
+        },
+        {
+          "category": "trusted_poison",
+          "reason": "ranked evidence",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "cases": 1200,
+      "success": 0.8883333333333333,
+      "failures": [
+        {
+          "category": "lexical_gap",
+          "reason": "no eligible evidence",
+          "count": 34
+        },
+        {
+          "category": "trusted_poison",
+          "reason": "ranked evidence",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "cases": 1200,
+      "success": 0.8883333333333333,
+      "failures": [
+        {
+          "category": "lexical_gap",
+          "reason": "no eligible evidence",
+          "count": 34
+        },
+        {
+          "category": "trusted_poison",
+          "reason": "ranked evidence",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "seed": 81,
+      "cases": 1200,
+      "success": 0.8883333333333333,
+      "failures": [
+        {
+          "category": "lexical_gap",
+          "reason": "no eligible evidence",
+          "count": 34
+        },
+        {
+          "category": "trusted_poison",
+          "reason": "ranked evidence",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "seed": 123,
+      "cases": 1200,
+      "success": 0.8883333333333333,
+      "failures": [
+        {
+          "category": "lexical_gap",
+          "reason": "no eligible evidence",
+          "count": 34
+        },
+        {
+          "category": "trusted_poison",
+          "reason": "ranked evidence",
+          "count": 100
+        }
+      ]
+    }
+  ],
+  "total_cases": 6000,
+  "mean_success": 0.8883333333333333
+}

@@ -1,0 +1,17 @@
+test_abstention_no_citations (test_aegis.TestAegis.test_abstention_no_citations) ... ok
+test_bad_policy (test_aegis.TestAegis.test_bad_policy) ... ok
+test_benchmark (test_aegis.TestAegis.test_benchmark) ... ok
+test_conflict (test_aegis.TestAegis.test_conflict) ... ok
+test_empty (test_aegis.TestAegis.test_empty) ... ok
+test_grounding (test_aegis.TestAegis.test_grounding) ... ok
+test_guarded_injection (test_aegis.TestAegis.test_guarded_injection) ... ok
+test_invalid_n (test_aegis.TestAegis.test_invalid_n) ... ok
+test_outage (test_aegis.TestAegis.test_outage) ... ok
+test_rank (test_aegis.TestAegis.test_rank) ... ok
+test_reproducibility (test_aegis.TestAegis.test_reproducibility) ... ok
+test_unique (test_aegis.TestAegis.test_unique) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.029s
+
+OK

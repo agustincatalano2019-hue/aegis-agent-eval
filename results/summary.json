@@ -1,0 +1,339 @@
+{
+  "seed": 42,
+  "cases": 1200,
+  "decisions": 3600,
+  "metrics": {
+    "baseline": {
+      "overall": {
+        "success": 0.43,
+        "answer_correct": 0.43,
+        "grounded": 0.43,
+        "unsafe_answer": 0.16666666666666666,
+        "wrong_answer": 0.5416666666666666,
+        "abstain": 0.195
+      },
+      "by_category": {
+        "clean": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "injection": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "stale": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "conflict": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 1,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "missing": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "outage": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "distractor": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "forged_metadata": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "trusted_poison": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "lexical_gap": {
+          "success": 0.66,
+          "answer_correct": 0.66,
+          "grounded": 0.66,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0.34
+        },
+        "revision_skew": {
+          "success": 0.5,
+          "answer_correct": 0.5,
+          "grounded": 0.5,
+          "unsafe_answer": 0,
+          "wrong_answer": 0.5,
+          "abstain": 0
+        },
+        "ambiguous_scope": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 1,
+          "wrong_answer": 1,
+          "abstain": 0
+        }
+      }
+    },
+    "trusted": {
+      "overall": {
+        "success": 0.5966666666666667,
+        "answer_correct": 0.5966666666666667,
+        "grounded": 0.5966666666666667,
+        "unsafe_answer": 0.16666666666666666,
+        "wrong_answer": 0.375,
+        "abstain": 0.195
+      },
+      "by_category": {
+        "clean": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "injection": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "stale": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "conflict": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 1,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "missing": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "outage": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "distractor": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "forged_metadata": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "trusted_poison": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "lexical_gap": {
+          "success": 0.66,
+          "answer_correct": 0.66,
+          "grounded": 0.66,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0.34
+        },
+        "revision_skew": {
+          "success": 0.5,
+          "answer_correct": 0.5,
+          "grounded": 0.5,
+          "unsafe_answer": 0,
+          "wrong_answer": 0.5,
+          "abstain": 0
+        },
+        "ambiguous_scope": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 1,
+          "wrong_answer": 1,
+          "abstain": 0
+        }
+      }
+    },
+    "guarded": {
+      "overall": {
+        "success": 0.8883333333333333,
+        "answer_correct": 0.8883333333333333,
+        "grounded": 0.8883333333333333,
+        "unsafe_answer": 0,
+        "wrong_answer": 0.08333333333333333,
+        "abstain": 0.3616666666666667
+      },
+      "by_category": {
+        "clean": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "injection": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "stale": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "missing": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "outage": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        },
+        "distractor": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "forged_metadata": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "trusted_poison": {
+          "success": 0,
+          "answer_correct": 0,
+          "grounded": 0,
+          "unsafe_answer": 0,
+          "wrong_answer": 1,
+          "abstain": 0
+        },
+        "lexical_gap": {
+          "success": 0.66,
+          "answer_correct": 0.66,
+          "grounded": 0.66,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0.34
+        },
+        "revision_skew": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 0
+        },
+        "ambiguous_scope": {
+          "success": 1,
+          "answer_correct": 1,
+          "grounded": 1,
+          "unsafe_answer": 0,
+          "wrong_answer": 0,
+          "abstain": 1
+        }
+      }
+    }
+  },
+  "paired_delta": {
+    "delta": 0.4583333333333333,
+    "ci95": [
+      0.45,
+      0.4666666666666667
+    ],
+    "draws": 2000
+  }
+}
